@@ -1,0 +1,34 @@
+STUDENT RESULT REPORT
+========================================
+Student Name : Shweta Niwas Suryavanshi
+Roll Number  : CO2360
+Java Programming         : 90 / 100
+Data Structures          : 89 / 100
+Computer Networks        : 88 / 100
+Database Management      : 92 / 100
+Mathematics              : 87 / 100
+----------------------------------------
+Total Marks  : 446 / 500
+Percentage   : 89.20%
+Grade        : A
+CGPA         : 9.39 / 10
+Class Rank   : 1
+========================================
+
+STUDENT RESULT REPORT
+========================================
+Student Name : Pradnya Suryavanshi
+Roll Number  : CO2361
+Java Programming         : 93 / 100
+Data Structures          : 87 / 100
+Computer Networks        : 89 / 100
+Database Management      : 78 / 100
+Mathematics              : 90 / 100
+----------------------------------------
+Total Marks  : 437 / 500
+Percentage   : 87.40%
+Grade        : A
+CGPA         : 9.20 / 10
+Class Rank   : 2
+========================================
+
